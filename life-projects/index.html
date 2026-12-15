@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LifeProjects</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B1%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-top">
+      <h1>LifeProjects</h1>
+      <div class="sort-controls">
+        <label for="sort-select">Sort by</label>
+        <select id="sort-select">
+          <option value="ratio">Days elapsed &divide; interval</option>
+          <option value="daysElapsed">Days since done</option>
+          <option value="name">Name</option>
+        </select>
+      </div>
+    </div>
+    <p class="summary" id="summary"></p>
+  </header>
+
+  <main id="task-list" class="task-list"></main>
+
+  <footer class="app-footer">
+    <p>Data is saved locally in this browser (localStorage). Ranking value = days since done &divide; interval (days allowed between times).</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
